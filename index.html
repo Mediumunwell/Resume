@@ -1,88 +1,553 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Evan Shipley-Friedt's CV and selected work in scientific computing, energy systems, and game development.">
-<meta name="theme-color" content="#07101d">
-<title>Evan Shipley-Friedt | CV and Selected Work</title>
-<link rel="stylesheet" href="assets/cv.css">
-<script src="assets/orbit.js" defer></script>
+<title>Evan's Resume</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=0.5">
+<style>
+* {
+  box-sizing: border-box;
+}
+h6{
+font-family: 'Brush Script MT';
+}
+
+.h6{font-family: 'sans-serif';}
+
+/* Style the body */
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+details > summary {
+  padding: 4px;
+  width: 200px;
+  background-color: #eeeeee;
+  border: none;
+  box-shadow: 1px 1px 2px #bbbbbb;
+  cursor: pointer;
+}
+
+details > p {
+  background-color: #eeeeee;
+  padding: 4px;
+  margin: 0;
+  box-shadow: 1px 1px 2px #bbbbbb;
+}
+
+.px_y{
+font-size: 20px;
+background: #eeeeee;
+margin: 0;
+width: 100%
+}
+.px_z{
+font-size: 20px;
+margin: 0;
+width: 100%
+}
+
+.p2 {
+  font-size: 14px;
+  margin: 0;
+  width: 100%
+}
+
+.tab { margin-left: 40px; }
+.tab5 { margin-left: 200px; }
+
+/* Header/logo Title */
+.header {
+  padding: 40px;
+  text-align: center;
+  background: #1abc9c;
+  color: white;
+  width: 100%
+}
+
+/* Style the top navigation bar */
+.navbar {
+  display: flex;
+  flex: 100%;
+  background-color: #333;
+}
+
+/* Style the navigation bar links */
+.navbar a {
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.navbar .nav-label {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Column container */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Create two unequal columns that sits next to each other */
+/* Sidebar/left column */
+.side {
+  flex: 30%;
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+
+/* Main column */
+.main {
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Fake image, just for this example */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Footer */
+.footer {
+  padding: 10px;
+  text-align: center;
+  width: 100%;
+  background: #ddd;
+}
+* {
+box-sizing: border-box;
+}
+
+.column {
+  float: left;
+  width: 50%;
+  padding: 10px;
+}
+
+/* Clearfix (clear floats) */
+.row2::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+  body{
+      left:0;
+      right:0;
+  }
+  .row {
+    /*flex: 50%*/
+    /*flex-direction: column;*/
+  }
+}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="mast wrap">
-<a class="brand" href="./"><span aria-hidden="true">✦</span> Evan Shipley-Friedt</a>
-<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
-</header>
-<main id="main" class="wrap">
-<section class="hero" aria-labelledby="name">
-<div class="intro">
-<p class="label">Western Maryland / Selected work</p>
-<h1 id="name">Evan<br>Shipley-Friedt<span>.</span></h1>
-<p class="lead">I build simulations, design energy systems, and make games.</p>
-<p class="muted">Astronomy and astrophysics graduate with an engineering background and hands-on experience in technical troubleshooting and customer support.</p>
-<div class="actions"><a class="primary" href="#work">Explore projects <span aria-hidden="true">↘</span></a><a href="#cv">Read my CV</a></div>
+
+<!-- Note -->
+<div class=row>
+<div style="">
+   <h6 class="px_y" style="text-align:center">Curriculum Vitae</h6>
+
+<!-- Header -->
+<div class=row>
+<div class="header">
+  <h1>Evan Shipley-Friedt</h1>
+  <p2>(301) 461-5343<br>
+    evanpmsheep@gmail.com</p>
+    <p><a style="color:white" href="https://docs.google.com/document/d/1a-osuzpii5KdYh5lmaJf14Ts3f4NHY63L4-7Cx977_I/edit" target="_blank" rel="noopener noreferrer">Two-Page Resume</a> (Google Doc)</p>
 </div>
-<figure class="observatory">
-<svg viewBox="0 0 520 480" role="img" aria-labelledby="orb-title orb-desc">
-<title id="orb-title">Orbital instrument</title><desc id="orb-desc">An illustration of a blue planet, a tilted orbit, and coordinates inspired by orbital simulations.</desc>
-<defs>
-<radialGradient id="space"><stop stop-color="#16365a"/><stop offset="1" stop-color="#091321"/></radialGradient>
-<radialGradient id="planet" cx=".31" cy=".26" r=".75"><stop stop-color="#d7f9ff"/><stop offset=".26" stop-color="#75d4e9"/><stop offset=".56" stop-color="#2b78aa"/><stop offset=".82" stop-color="#173858"/><stop offset="1" stop-color="#091321"/></radialGradient>
-<linearGradient id="ring"><stop stop-color="#75d4e9" stop-opacity=".18"/><stop offset=".56" stop-color="#8fe8ff"/><stop offset="1" stop-color="#75d4e9" stop-opacity=".56"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#87c5ef" stroke-opacity=".12"/></pattern>
-<clipPath id="clip"><circle cx="260" cy="235" r="101"/></clipPath>
-</defs>
-<rect width="520" height="480" fill="url(#space)"/><rect width="520" height="480" fill="url(#grid)"/>
-<g fill="none" stroke="#89c5e9" stroke-opacity=".27"><circle cx="260" cy="235" r="178" stroke-dasharray="2 8"/><circle cx="260" cy="235" r="152"/><path d="M260 45V425M67 235h386"/><ellipse cx="260" cy="235" rx="191" ry="66" transform="rotate(-30 260 235)"/></g>
-<g fill="#bde9fc"><circle cx="86" cy="122" r="2"/><circle cx="430" cy="81" r="1.5"/><circle cx="389" cy="345" r="2"/><circle cx="95" cy="348" r="1"/><circle cx="338" cy="62" r="1"/><circle cx="443" cy="251" r="1"/></g>
-<circle cx="260" cy="235" r="102" fill="url(#planet)" stroke="#a7f0ff" stroke-opacity=".53"/>
-<g clip-path="url(#clip)" fill="none" stroke="#a7f0ff" stroke-opacity=".3"><path d="M149 206q115 40 233-32M149 227q115 40 233-32M149 248q115 40 233-32M149 269q115 40 233-32M149 290q115 40 233-32M148 311q115 40 233-32"/></g>
-<path d="M69 235a191 66 0 0 0 382 0" transform="rotate(-30 260 235)" fill="none" stroke="url(#ring)" stroke-width="2.5"/>
-<g class="orbiter"><circle cx="95" cy="330.5" r="12" fill="#8fe8ff" opacity=".22"/><circle cx="95" cy="330.5" r="4" fill="#defaff"/></g>
-<g fill="#a4c3df" font-family="monospace" font-size="11" letter-spacing="1"><text x="22" y="29">FIG. 01 / ORBITAL STUDY</text><text x="22" y="454">ILLUSTRATION · NOT TO SCALE</text><text x="440" y="454">ES / CV</text></g>
-</svg>
-<figcaption><span>01 / Orbital study</span><button type="button" id="orbit-toggle" aria-pressed="false" hidden>Animate orbit</button></figcaption>
-</figure>
-</section>
-<section id="work" aria-labelledby="work-title">
-<p class="label">01 / Portfolio</p><h2 id="work-title">Selected projects</h2>
-<div class="exhibits">
-<article class="card"><div class="card-top"><span class="label">01 / Simulation</span><span class="index" aria-hidden="true">◎</span></div><h3>Apollo 13 trajectory</h3><p>A 3D Earth–Moon trajectory model built in Python. I used numerical integration and visualization to explore how changes in velocity affect the modeled flight path.</p><a href="Apollo_13_Project.html" target="_blank" rel="noopener noreferrer">Open the notebook preview <span aria-hidden="true">↗</span></a></article>
-<article class="card"><div class="card-top"><span class="label">02 / Energy</span><span class="index" aria-hidden="true">☼</span></div><h3>Residential solar design</h3><p>I designed a residential photovoltaic layout and prepared a permit package using SolarDesignTool. The package shows how the design was documented.</p><a href="https://drive.google.com/file/d/18rEgBdOo2Az1rE_ZDCH-VASSPJZ7d57F/view?usp=sharing" target="_blank" rel="noopener noreferrer">View the permit package <span aria-hidden="true">↗</span></a></article>
-<article class="card"><div class="card-top"><span class="label">03 / Game development</span><span class="index" aria-hidden="true">◇</span></div><h3>Knights of the Round Table</h3><p>A cooperative RPG project for Warcraft III. I use World Editor and scripting to build gameplay systems and develop the world.</p><a href="https://www.hiveworkshop.com/threads/knights-of-the-round-table-epic-rpg.278483/#post-2817886" target="_blank" rel="noopener noreferrer">Read the development thread <span aria-hidden="true">↗</span></a></article>
-<article class="card"><div class="card-top"><span class="label">04 / Scientific computing</span><span class="index" aria-hidden="true">✧</span></div><h3>Galaxy simulation</h3><p>An N-body spiral galaxy model in C using the Barnes–Hut algorithm, with experiments involving a density wave and a dark-matter halo.</p><a href="https://github.com/Mediumunwell/Galaxy_Sim" target="_blank" rel="noopener noreferrer">Browse the source <span aria-hidden="true">↗</span></a></article>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+  <a href="https://www.linkedin.com/in/evan-shipley-friedt-4020b115b/" target="_blank" rel="noopener noreferrer"><img width=75
+   height=50 border=0 hspace=0 src="https://64.media.tumblr.com/4b2e65541d6679cd29f416fffe1659af/392123dceda78e58-5b/s540x810/c61a32214d035baa596f317dee2f640c98a91329.pnj"></img></a>
+  <a class="nav-label" href="https://eshipley.myportfolio.com/" target="_blank" rel="noopener noreferrer">ePortfolio</a>
+  <div style="padding:14px 16px;color:white;">
+    <a class="nav-label" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=evanpmsheep@gmail.com" target="_blank" rel="noopener noreferrer" style="padding:0;gap:8px;">
+      <img src="assets/gmail.png" width="28" height="28" alt="" aria-hidden="true">
+      <span>Email Evan</span>
+    </a>
+    <span style="display:block;font-size:12px;margin-top:4px;user-select:text;">evanpmsheep@gmail.com</span>
+  </div>
+  <a href="https://en.wikiversity.org/wiki/3D_Scan/Kinect_Makerbot/Howard_Community_College/Spring2012/P1550jme" target="_blank" rel="noopener noreferrer"><img width=50 height=50 border=0 hspace=0 padding=5px src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Wikiversity-logo.svg/1280px-Wikiversity-logo.svg.png"></img></a>
 </div>
-<details class="more"><summary>More notebooks, coursework, and tutorials</summary><ul>
-<li><a href="ES_Phys165_F19_Lab1.html" target="_blank" rel="noopener noreferrer">Type Ia supernova data fitting</a></li>
-<li><a href="ES_Phys165_F19_Lab2.html" target="_blank" rel="noopener noreferrer">Z boson width: observations and Monte Carlo</a></li>
-<li><a href="ES_Phys165_F19_Lab3.html" target="_blank" rel="noopener noreferrer">Asteroid-impact analysis</a></li>
-<li><a href="HW4.pdf" target="_blank" rel="noopener noreferrer">Monte Carlo integration</a></li>
-<li><a href="HW5.pdf" target="_blank" rel="noopener noreferrer">Coupled orbital equations</a></li>
-<li><a href="https://en.wikiversity.org/wiki/3D_Scan/Kinect_Makerbot/Howard_Community_College/Spring2012/P1550jme" target="_blank" rel="noopener noreferrer">3D scanning and printing tutorials</a></li>
-</ul></details>
-</section>
-<section id="cv" aria-labelledby="cv-title">
-<p class="label">02 / Background</p><h2 id="cv-title">Curriculum vitae</h2>
-<div class="cv-columns">
-<div><h3>Education</h3>
-<p><strong>University of Maryland, College Park</strong><br>B.S. in Astronomy and Astrophysics<br><span class="muted">Degree issued August 2026</span></p>
-<p><strong>Howard Community College</strong><br>A.A. in Engineering · 2017</p>
-<p><strong>Terrapin Works</strong><br>Safety Training and Instructional Electronics Shop authorization · May 2025</p>
-</div><div><h3>Experience</h3>
-<p><strong>M-NCPPC Parks and Recreation</strong><br>Customer service and facility operations<br><span class="muted">June 2013 – April 2023</span></p>
-<p><strong>Home Helpers of Westminster</strong><br>Caregiver · 2025–2026</p>
-<p><strong>Tower Federal Credit Union</strong><br>Member services · 2017–2018</p>
-</div></div>
-<p class="skills"><strong>Tools:</strong> Python, C/C++, MATLAB, Linux, HTML/CSS, Warcraft III World Editor, and 3D modeling and printing.</p>
-<div class="actions"><a href="https://eshipley.myportfolio.com/" target="_blank" rel="noopener noreferrer">Energy &amp; astrophysics ePortfolio ↗</a><a href="skills-values-resume.html" target="_blank" rel="noopener noreferrer">Skills &amp; values résumé ↗</a></div>
-</section>
-<section id="contact" aria-labelledby="contact-title">
-<p class="label">03 / Contact</p><h2 id="contact-title">Get in touch</h2>
-<div class="actions"><a class="primary" href="mailto:evanpmsheep@gmail.com">Email Evan</a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=evanpmsheep@gmail.com" target="_blank" rel="noopener noreferrer">Open Gmail ↗</a><a href="https://github.com/Mediumunwell" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/evan-shipley-friedt-4020b115b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
-</section>
-</main>
-<footer class="wrap foot"><span>Evan Shipley-Friedt</span><a href="#main">Back to top ↑</a></footer>
+
+<!-- The flexible grid (content) -->
+<div class="row">
+  <div class="side">
+    <h2>About Me</h2>
+    <p>Photo of...</p>
+    <div class="fakeimg" style="height:140px;width:165px;"><img width=125 height=100 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqlpxbPkSb5N5LGw9vgiYyBD23xz39rINIhXjFTr3UQ4gW-uklCeL5bmFOaTH-Mn_ykTE&usqp=CAU"></img></div>
+     <p>what it's like living in western Maryland</p>
+
+     <h2>Goals</h2>
+     <h5>Career Objective: Aerospace Engineer</h5>
+    <div class="fakeimg" style="height:190px;width:240px;"><img width=200 height=150 src="https://64.media.tumblr.com/96026fbb2f78741748e1f74c7f712287/10fb61fcbf660709-53/s640x960/580045ed065dd401d584b57a268314b08b01d583.jpg"></img></div><br>
+     <p>My plan to install solar panels on my roof in Beltsville.</p>
+    <div class="fakeimg" style="height:190px;width:240px;"><a href="https://drive.google.com/file/d/18rEgBdOo2Az1rE_ZDCH-VASSPJZ7d57F/view?usp=sharing" target="_blank" rel="noopener noreferrer"><img width=200 height=150 src="https://64.media.tumblr.com/8574df09274b6be7a00213ac70d18731/60a262154254d0da-07/s1280x1920/0aa29513c075648edc71b583acbc81765551afc2.jpg"></a></img></div>
+    <div class=footer style="height:70px;width:240px;">Image links to my DIY solar panel permit package I created on solardesigntool.com</footer></div>
+    <br><br>
+    <div>
+    <details>
+      <summary style="font-family:'Brush Script MT'">Developmental Goals</summary>
+      <p><p2 class=tab><small>            If you are planning for a year, sow rice;</small></p></p>
+      <p><p2 class=tab><small>            if you are planning for a decade, plant trees;</small></p></p>
+      <p><p2 class=tab><small>            if you are planning for a lifetime, educate people.</small></p></p>
+      <p><p2 class=tab5><small>                                       - Chinese Proverb</small></p></p>
+      <p>My plan for growth involves educating others through teaching courses, tutoring, and creating videos on recent discoveries and important mathematical methods in physics, astronomy, and coding,  </p>
+      <p><b>Coding</b><br>
+        Scratch is a coding language with a graphical user interface (GUI) that allows you to create digital stories, games and animations. Scratch is specifically designed for young people, but people of all ages create and share with Scratch making it the largest coding community for children.</p>
+        <p>Below is a game I designed using Scratch.</p>
+        <div class="fakeimg" style="height:190px;width:240px;"><a href="https://scratch.mit.edu/projects/480980507/" target="_blank" rel="noopener noreferrer"><img width=200 height=150 src="https://64.media.tumblr.com/a4c439fb8d0b7bd40c5786fef10258c8/6c0bdd288e672794-04/s540x810/3f9e9b7fb3d9e8c1910192c8c7d568944585d86f.jpg"></a></img></div>
+        <div class=footer style="height:70px;width:240px;">Image links to my games summary page on Scratch.mit.edu</footer></div>
+        <p>Another way I learned to code was by creating a game using the GUI in Warcraft III World-Editor software along with JASS (Just Another Scripting Syntax) and vJASS which taught me about object oriented programming with libraries, structs, methods, and global variables versus local variables.</p>
+        <div class="fakeimg" style="height:190px;width:240px;"><a href="https://www.hiveworkshop.com/threads/knights-of-the-round-table-epic-rpg.278483/#post-2817886" target="_blank" rel="noopener noreferrer"><img width=200 height=150 src="https://64.media.tumblr.com/1fe5f95e39a0cc25c062275e0a05b7b0/a84383b4ade6eed5-60/s540x810/d232f1c92f3eef4e420f715e5fc7ee6892e62a59.jpg"></a></img></div>
+        <div class=footer style="height:70px;width:240px;">Image links to my game's development page on thehiveworkshop.com</footer></div>
+        <p>For a good introduction to Python and key concepts in astronomy and physics I have the following small projects to share:</p>
+        <p><a href="ES_Phys165_F19_Lab1.html" target="_blank" rel="noopener noreferrer">Fitting SN1a magnitude vs redshift data for &Omega;<sub>M</sub> and &Omega;<sub>&Lambda;</sub> </a></p>
+        <p><a href="ES_Phys165_F19_Lab2.html" target="_blank" rel="noopener noreferrer">The Z Boson Width: Data compared to simulation (i.e. Monte Carlo)</a></p>
+        <p><a href="ES_Phys165_F19_Lab3.html" target="_blank" rel="noopener noreferrer">Possible Asteroid Impact of Earth</a></p>
+        <p>For C, Linux, bash, and cSh I would recommend using Visual Studio along with Windows Subsystem for Linux 2 (if on a Windows machine) for learning to code at the lowest level of a computer's operating system. This allows for code to be run quickly and efficiently using all of the computers processing power which is especially useful in running a very high number of loop iterations like for galaxy simulations.</p>
+        <p><a href="HW1.pdf" target="_blank" rel="noopener noreferrer">CPU Expense of Various Mathematical Operations</a> (pdf)</p>
+        <p><a href="Shipley_HW1.zip" target="_blank" rel="noopener noreferrer"><p2 class=tab><small>my code (zip)</small></a></p>
+        <p><a href="HW2.pdf" target="_blank" rel="noopener noreferrer">CPU Expense of Static vs Dynamic Matrices and Rounding Error</a> (pdf)</p>
+        <p><a href="Shipley_HW2.zip" target="_blank" rel="noopener noreferrer"><p2 class=tab><small>my code (zip)</small></a></p>
+        <p><a href="HW3.pdf" target="_blank" rel="noopener noreferrer">Golden Mean Rounding Error & Spin Period of Asteroid</a> (pdf)</p>
+        <p><a href="Shipley_HW3.zip" target="_blank" rel="noopener noreferrer"><p2 class=tab><small>my code (zip)</small></a></p>
+        <p><a href="HW4.pdf" target="_blank" rel="noopener noreferrer">Rayleigh Distributed Deviate & Monte Carlo Integration</a> (pdf)</p>
+        <p><a href="Shipley_HW4.zip" target="_blank" rel="noopener noreferrer"><p2 class=tab><small>my code (zip)</small></a></p>
+        <p><a href="HW5.pdf" target="_blank" rel="noopener noreferrer">Coupled ODEs: 2D Orbit</a> (pdf)</p>
+        <p><a href="Shipley_HW5.zip" target="_blank" rel="noopener noreferrer"><p2 class=tab><small>my code (zip)</small></a></p>
+        <p><b>3D printing,</b><br>
+       In the navigation bar I have a link to Wikiversity where I worked on tutorials to instruct on how to 3D print using a MakerBot, and also how to 3D scan objects and make printable files.</p>
+        <p><b>Astrophysics</b></p>
+      <p>I am most well versed in the subjects of astronomy and physics which can be seen in the projects section.</p>
+    </div>
+    <br>
+    <div>
+      <details>
+        <summary style="font-family:'Brush Script MT'">Skills</summary>
+        <p>Coding in:<br>
+           Python, C/Linux/bash/cSh, C++, MATLAB, HTML, CSS, JAVA, LUA, JASS, VJASS</p>
+
+        <p>Technical Troubleshooting</p>
+
+        <p>3D Modeling and Printing</p>
+
+        <p><b>Terrapin Works Badges</b><br>
+          Safety Training and Instructional Electronics Shop<br>
+          University of Maryland, May 2025<br>
+          Includes authorization to use the Instructional Electronics Shop soldering lab.</p>
+
+        <p>Communication and Customer Service</p>
+
+        <p>Teamwork and Leadership</p>
+  </div>
+  <br>
+  <div>
+    <details>
+      <summary style="font-family:'Brush Script MT'">Awards</summary>
+      <p>2007 National Finalist for U.S. National Chemistry Olympiad</p>
+
+      <p>HCC Math Competition 3rd place</p>
+
+      <p>Distinguished Honor Roll HS and College</p>
+
+      <p>5/5 Advanced Placement Physics</p>
+</div>
+<br>
+<div>
+  <details>
+    <summary style="font-family:'Brush Script MT'">References</summary>
+    <p>Astronomy Professor/Mentor/Advisor - Dr. Melissa Hayes-Gehrke - 301-405-1562<br>
+       <a href= "mailto: 	mhayesge@umd.edu" target="_blank" rel="noopener noreferrer">mhayesge@umd.edu</a></p>
+    <p>M-NCPPC Beltsville CC Director - Leigh Ann Eckenrode - 301-937-6613 <br>
+       <a href= "mailto: leighann.eckenrode@pgparks.com" target="_blank" rel="noopener noreferrer">leighann.eckenrode@pgparks.com</a></p>
+       <p>Engineering Instructor/Mentor - Mark Edelen - 443-518-4222<br>
+          <a href= "mailto: MEdelen@howardcc.edu" target="_blank" rel="noopener noreferrer">MEdelen@howardcc.edu</a></p>
+       <p>Theoretical/Computational Astrophysics Professor - Dr. Massimo Ricotti - 301-405-5097<br>
+          <a href= "mailto: ricotti@astro.umd.edu" target="_blank" rel="noopener noreferrer">ricotti@astro.umd.edu</a></p>
+</div>
+<br>
+<div>
+  <details>
+    <summary style="font-family:'Brush Script MT'">Interests</summary>
+    <p>Blogs and scholarly articles about new discoveries especially those from the James Webb Space Telescope</p>
+
+    <p>Novels and audiobooks such as by Brian Green and Neil DeGrasse Tyson</p>
+
+    <p>Societal advances that use mostly renewable energy and materials or solve serious current world problems in unconventional ways</p>
+
+    <p>Space flight and its dangers</p>
+
+    <p>Philosophy and its ties to physics and nature</p>
+
+    <p>Waves: light waves, sound waves, and gravitational waves, making waves in the ocean, the snow, and in making an impact</p>
+</div>
+</div>
+
+
+  <div class="main">
+    <h2>Education</h2>
+    <p><b>University of Maryland, College Park, MD — B.S. in Astronomy and Astrophysics</b><br>
+      Degree issued August 2026</p>
+      <p class="p2">Career related courses: Intro to Python, Computational Astrophysics, Theoretical Astrophysics, Modern Physics, Introduction to Computer Programming via the Web,
+       Math Methods for Physics II, Observational Astronomy, Intro to Astronomy II, Experimental Physics: Mechanics & Heat, Experimental Physics: Optics, Physics: Waves, Physics: Fields<br>
+    <p><b>Howard Community College, Columbia, MD — Engineering</b><br>
+      August 2008 - May 2017</p>
+      <p class="p2">Career related courses: Physics III, Calculus III, Intro to MATLAB, Intro to Engineering, Astronomy, Differential Equations, Thermodynamics, Mechanics of Materials, Dynamics, Statics<br>
+    <p><b>Garrett College, Oakland, MD — Distance Learning</b><br>
+      August 2007 - May 2008</p>
+    <p><b>Southern Garrett High School, Oakland, MD — Diploma</b><br>
+      August 2004 - June 2008</p>
+      <p class="p2">Career related courses: Auto-Computer Aided Design, Mechanical Drafting, Technology Education, AP Physics II<br></p>
+    <br>
+
+    <h2>Projects</h2>
+
+    <h4 style="color:mediumaquamarine">Click any image to proceed to the project itself</h4>
+
+    <h5>Project Design: Pressure Vessel (Stress and Drop Test) - 2017</h5>
+    <div class="row2">
+    <div class="column" style="height:220px;width:600px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=620 height=180 src="https://64.media.tumblr.com/dc3b474ec4a5664de5d22a9189817100/20f52cb1d9649658-62/s400x600/249e8a5ad054ddeeba3d6fbc21a02ae0694a3168.pnj" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:600px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=620 height=200 src="https://64.media.tumblr.com/47bc7bb1b1afc0db7696849d36e3c4b7/20f52cb1d9649658-fa/s400x600/26e4db7d8aed4c8ca827869be4f8a10990f58d31.pnj" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/691e5f9909ddf3796a88633785b2dba2/20f52cb1d9649658-95/s540x810/582ecfaf054977ab1db5e183d6b56fa7975fe38a.png" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=222 height=200 src="https://64.media.tumblr.com/e36ea610f23cbb53e1b4a4e9db46ccab/20f52cb1d9649658-67/s540x810/32178d40a3cf038efb77fe4f2f236e6705ba9049.pnj" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=222 height=200 src="https://64.media.tumblr.com/ba220f42c05b85ce6b6c31a8e10ab3f0/20f52cb1d9649658-8c/s540x810/e6daa4f4b27630aec3a7520ef908f220ebb63553.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=222 height=200 src="https://64.media.tumblr.com/4653ec415bb9e5b801d9b34a8427e438/20f52cb1d9649658-60/s540x810/4835af943d3d6e0b38611155b684c401f279bef6.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=222 height=200 src="https://64.media.tumblr.com/90fa15a54d1ed95a4506aaa5a76eb8bd/20f52cb1d9649658-a8/s540x810/6abc9417a8dda17c5a774b298a789307d1335d54.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/14IKrEtKFtsRT2x1U8ZPhOJrNNbf-YXzraQ3ykSQYdBM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=222 height=200 src="https://64.media.tumblr.com/fd4dbe2079137954b6ca3e10af6fa208/20f52cb1d9649658-11/s540x810/49217ae8217f22f5d497b5a3194c1d5a20358b6d.jpg" style="width:100%"></a></img></div>
+    </div>
+    <br>
+    <h5>Python Project: Apollo 13 (Spaceflight Simulation) - 2019</h5>
+    <div class="row2">
+    <div class="column" style="height:540px;width:640px;background-color: #aaa;
+    padding: 20px;"><a href="Apollo_13_Project.html" target="_blank" rel="noopener noreferrer">
+      <img width=660 height=500 src="https://64.media.tumblr.com/1000f8428e9ce113b2c1069b46f1d456/c659b3e8b0a02a3f-08/s540x810/72aa4fe7a5ee909f615b6e5f14260b508d9524ca.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="Apollo_13_Project.html" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/4a55903824cd1ab6f92f02b2069c2b30/284f574b5ceea20d-91/s540x810/ee4b6f51490acdd74e093b993de1d2669b243964.pnj" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="Apollo_13_Project.html" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/bf0da95bfbaf1806859c863923890cc4/c9f50af08957a56f-43/s540x810/f4baa2a4e1cdbae9d68decb7dd64ba767009ed9d.pnj" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="Apollo_13_Project.html" target="_blank" rel="noopener noreferrer">
+      <img width=24 height=200 src="https://64.media.tumblr.com/4a55903824cd1ab6f92f02b2069c2b30/284f574b5ceea20d-91/s540x810/ee4b6f51490acdd74e093b993de1d2669b243964.pnj" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="Apollo_13_Project.html" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/f4a8e81de0cd83e8b4f92e35e48374b1/0a1f98a1a4523a75-e4/s540x810/12a0a11763f5797c3bf4a980929f2cd7db1f375e.pnj" style="width:100%"></a></img></div>
+    </div>
+    <p>Images link to an html preview of the project page written in Jupyter Notebook</p>
+    <p class="p2">Download Actual Project: <a href="Apollo_13_Project.ipynb" target="_blank" rel="noopener noreferrer">Apollo_13_Project.ipynb</a></p>
+    <br>
+    <h4>Peer Reviewed Projects:</h4>
+    <h5>Comparitive Brightness and Size Analysis of NGC 7814 (The Little Sombrero Galaxy) - 2020</h5>
+    <div class="row2">
+    <div class="column" style="height:240px;width:620px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1YBqvLXZ3IDNXmpz-OwtNloVjidFwRrFMLUR7AXUdJqE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/2beb544069d3aaf892e53e833fb314e2/54134090f6b3461d-fb/s540x810/d940699530fe7815d7212de4a7b463f1cbdcff54.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1YBqvLXZ3IDNXmpz-OwtNloVjidFwRrFMLUR7AXUdJqE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/48c9859da2e00c9b98ad9ba3686a286f/54134090f6b3461d-3a/s540x810/ed14acae1a6ec5b7e05a8f85f38d7d656a295c22.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1YBqvLXZ3IDNXmpz-OwtNloVjidFwRrFMLUR7AXUdJqE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/17333951b26c36a22a4180d23fd0a72c/54134090f6b3461d-e7/s500x750/76dc08260e98e7e4594e6a51d6c4ce274a14f74e.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1YBqvLXZ3IDNXmpz-OwtNloVjidFwRrFMLUR7AXUdJqE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/7f46a5ba8d51ed645ec389e40a4fbed4/54134090f6b3461d-95/s400x600/983e6a56b44d759169e5f1dbc480ed8ca5b7b264.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1YBqvLXZ3IDNXmpz-OwtNloVjidFwRrFMLUR7AXUdJqE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/1c15e7106032ed95941193d0c195d964/54134090f6b3461d-78/s400x600/2e2306ebe11dcafe1ff3e16b212a5bae2739f694.jpg" style="width:100%"></a></img></div>
+    </div>
+    <br>
+      <h5>Analysis of the Period Amplitude Relationship in Mira Variables - 2020</h5>
+    <div class="row2">
+    <div class="column" style="height:240px;width:620px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1GP3R1wNoe5X1oQ8nmHK6iSrc5Ipuf8wPneNCUVSw6QU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=260 height=200 src="https://64.media.tumblr.com/79713fdc480edf5b127fa3fe33a24fcb/8fd917d7fd828955-35/s540x810/4129a91ab6e7960adabea06332bd648ef1ff6d5a.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1GP3R1wNoe5X1oQ8nmHK6iSrc5Ipuf8wPneNCUVSw6QU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=260 height=200 src="https://64.media.tumblr.com/9924231a7827e76736095b21bec5609e/8fd917d7fd828955-b0/s500x750/509da9327230e5253720b24681e8f3b83a0467cd.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1GP3R1wNoe5X1oQ8nmHK6iSrc5Ipuf8wPneNCUVSw6QU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/4d7ddb264f2443c0f76a48f88ef5b348/8fd917d7fd828955-41/s400x600/8077468c3e6a8014f18a4c1b8049fab482495aa2.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://docs.google.com/document/d/1GP3R1wNoe5X1oQ8nmHK6iSrc5Ipuf8wPneNCUVSw6QU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/2fce39ad6d8ee106a9fc6f9984a7436a/8fd917d7fd828955-ed/s400x600/6d1e76a1373db4be35240d0545cc4f4ab9e81aed.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:300px;background-color: #aaa;
+      padding: 20px;"><a href="https://docs.google.com/document/d/1GP3R1wNoe5X1oQ8nmHK6iSrc5Ipuf8wPneNCUVSw6QU/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/ecc6242b6b1e75972b7104412529c9f0/8fd917d7fd828955-fd/s400x600/5c628241580d253eda47d2a130fef3660f7584af.gifv" style="width:100%"></a></img></div>
+    </div>
+    <br>
+    <h5>Theoretical Astrophysics Derivation: Chandrasekhar Mass Limit - 2020</h5>
+    <div class="row2">
+    <div class="column" style="height:240px;width:640px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=260 height=200 src="https://64.media.tumblr.com/7fae715c68ae67cfb0d2ce9f0b112995/06884b7f5d492308-55/s540x810/fcefd8da89358cfb23dd5e20301da1cdb6218faf.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:640px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/3205abcc152c633ccf9c455572c7eb6b/06884b7f5d492308-b0/s540x810/05c920f16a0b8ce0e453fb758833ae400e93bf94.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:280px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=240 src="https://64.media.tumblr.com/14e872778cb312f26d9b8c266e710f55/06884b7f5d492308-89/s400x600/25779d4c1a8b4065c8810ac647d3357603f89159.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:280px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=240 src="https://64.media.tumblr.com/42ddbb477fb09f6c980eeb414549a558/06884b7f5d492308-c9/s400x600/4c717b887b7ce070aeb4e1a0526dab79b51ac9cc.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/00bd5f7ad51b5a7b7c4d5dbbc5b8b222/06884b7f5d492308-95/s400x600/aae80e09423813a41aaf57bbd25f60165c47d33d.jpg" style="width:100%"></a></img></div>
+    <div class="column" style="height:240px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=200 src="https://64.media.tumblr.com/1ec5bacee994d4f6d27cfe535aa00f44/06884b7f5d492308-9a/s400x600/4860b29a6f5f8969b420633a132076af1a72a156.jpg" style="width:100%"></a></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:260px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=220 src="https://64.media.tumblr.com/adc1bfc3295f44651e27bf5c5a16f6e2/06884b7f5d492308-d5/s400x600/e811ba9ecc923f2fa8bad2ddc7b6b9deb75784e7.gifv" style="width:100%"></a></img></div>
+    <div class="column" style="height:260px;width:320px;background-color: #aaa;
+    padding: 20px;"><a href="https://drive.google.com/file/d/1AzEu44acBTtZ-TdAsH6O9s3lbSC1d3Q9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+      <img width=240 height=220 src="https://64.media.tumblr.com/71cfe2372356f3f8cf5c5130c7ec04eb/06884b7f5d492308-57/s540x810/0569c430f99763baf6bddbe9110197f216f4ca0b.jpg" style="width:100%"></a></img></div>
+    </div>
+    <br>
+    <h2>National Engineers Week</h2>
+    <h5>Kinex Eiffel Tower & A-T-A-T, 2011-2012</h5>
+    <div class="row2">
+    <div class="column" style="height:250px;width:620px;background-color: #aaa;
+    padding: 20px;"><img width=222 height=220 src="https://64.media.tumblr.com/cb069bc56106d440febb02ecc52da92b/8afd53e762210683-77/s540x810/760acdab5fd5a6a8e7699e12ec2b95e4cc81b95a.jpg" style="width:100%"></img></div>
+    </div>
+    <div class="row2">
+    <div class="column" style="height:355px;width:310px;background-color: #aaa;
+    padding: 20px;"><img width=230 height=310 src="https://64.media.tumblr.com/e70e55133ac52b10e705bd54e3154c81/05c5e24e01dcdf20-6d/s540x810/eacadbb06c32dd1e75ca9e281ece0cb15511e040.jpg" style="width:100%"></img></div>
+    <div class="column" style="height:355px;width:310px;background-color: #aaa;
+    padding: 20px;"><img width=230 height=310 src="https://64.media.tumblr.com/64300fc80cabff501bb02b7753a4a659/82c7a9fc6868416f-06/s540x810/a3a0a9d959590d15813825e925b32523be64c50e.jpg" style="width:100%"></img></div>
+    </div>
+    <br>
+<!-- Footer -->
+<details>
+  <summary style="font-family:'Brush Script MT'">Philosophy</summary>
+<div style="">
+  <h6 class="px_y" style="text-align:center">In the words of:</h6>
+  <p class="px_z" style="font-family:'Brush Script MT'">Einstein:</p>
+  <p class="px_y" style="font-family:'Brush Script MT'">"A human being is a part of the whole called by us universe, a part limited in time and space. He experiences himself, his thoughts and feeling as something separated from the rest, a kind of optical delusion of his consciousness. This delusion is a kind of prison for us, restricting us to our personal desires and to affection for a few persons nearest to us. Our task must be to free ourselves from this prison by widening our circle of compassion to embrace all living creatures and the whole of nature in its beauty."</p>
+  <p class="px_z" style="font-family:'Brush Script MT'">“Try not to become a man of success. Rather become a man of value.”</p>
+  <p class="px_y" style="font-family:'Brush Script MT'">“The important thing is not to stop questioning. Curiosity has its own reason for existence. One cannot help but be in awe when he contemplates the mysteries of eternity, of life, of the marvelous structure of reality. It is enough if one tries merely to comprehend a little of this mystery each day.""</p>
+  <p class="px_z" style="font-family:'Brush Script MT'">“You never fail until you stop trying.”</p>
+  <p class="px_y" style="font-family:'Brush Script MT'">“It is not that I'm so smart. But I stay with the questions much longer.”</p>
+  <p class="px_z" style="font-family:'Brush Script MT'">“I know not with what weapons World War III will be fought, but World War IV will be fought with sticks and stones.”</p>
+  <p class="px_y" style="font-family:'Brush Script MT'">“The measure of intelligence is the ability to change.”</p><br>
+  <p class="px_z" style="font-family:'Brush Script MT'">Bruce Lee:</p>
+  <p class="px_y" style="font-family:'Brush Script MT'">"As you think, so shall you become."</p>
+  <p class="px_z" style="font-family:'Brush Script MT'">"To know oneself is to study oneself in action with another person."</p>
+  <p class="px_y" style="font-family:'Brush Script MT'">"Real living is living for others."</p>
+  <p class="px_z" style="font-family:'Brush Script MT'">"Take no thought of who is right or wrong or who is better than. Be not for or against."</p>
+  <p class="px_y" style="font-family:'Brush Script MT'">"Do not pray for an easy life, pray for the strength to endure a difficult one."</p>
+  <p class="px_z" style="font-family:'Brush Script MT'">"If you love life don't waste time, for time is what life is made up of."</p>
+</div>
+<p></p><br>
+<div class="px_z" style="font-family:'Brush Script MT'">Philosophy 101
+  <a href="https://drive.google.com/drive/folders/0B--ICMzRCmuJaTJBUnVlZzdhMGc?resourcekey=0-8jPqlXi7NLynGVWCtsvPBA&usp=sharing" target="_blank" rel="noopener noreferrer">Short Essay</a> &
+  <a href="https://drive.google.com/drive/folders/0B--ICMzRCmuJaTJBUnVlZzdhMGc?resourcekey=0-8jPqlXi7NLynGVWCtsvPBA&usp=sharing" target="_blank" rel="noopener noreferrer">Test Essays</a>
+</details>
+<br>
+<div>
+  <h3>Work Experience</h3>
+  <details>
+    <summary style="font-family:'Brush Script MT'">Employment history and caregiving experience</summary>
+    <p><b>Home Helpers of Westminster</b>, Westminster, MD — Caregiver</p>
+    <p>August 2025 - Present</p>
+      <p class=p2>Provide dependable in-home support and adjust to each client’s daily needs.</p><br>
+    <p><b>Private Household</b> — Family Caregiver</p>
+    <p>April 2023 - January 2025</p>
+      <p class=p2>Provided full-time care for a terminally ill family member through a two-year illness.</p><br>
+    <p><b>M-NCPPC</b>, Beltsville, MD — Customer Service / Facility Operations</p>
+    <p>June 2013 - April 2023</p>
+    <p style='font-size:8pt'>~30-40 hrs/week</p>
+      <p class=p2>Supported patrons in person and by phone. Registered participants for programs and helped run weekend facility operations. Completed maintenance and prepared rooms for events. Provided live sound support during selected performances.</p><br>
+    <p><b>Tower Federal Credit Union</b>, Ellicott City, MD — Member Services Representative</p>
+    <p>December 2017 - July 2018</p>
+    <p style='font-size:8pt'>~30-40 hrs/week</p>
+      <p class=p2>Assisted members with financial accounts</p><br>
+      <p><b>Gumbusters</b>, Ellicott City, MD — Cleaner</p>
+      <p>June 2017 - June 2019</p>
+      <p style='font-size:8pt'>~20-40 hrs/week</p>
+      <p class=p2>Temporary summer job cleaning sidewalks</p><br>
+      <p><b>KP Duty</b>, Beltsville, MD — Carpentry</p>
+      <p>June 2011 - August 2011, June 2012 - August 2012</p>
+      <p style='font-size:8pt'>~15-20 hrs/week</p>
+      <p class=p2>Assisted in restoring St. Thomas Apostle Church<br>
+        Landscaping and Construction work</p><br>
+    <p><b>Meals on Wheels</b>, Oakland, MD — Volunteer/Delivery</p>
+    <p>June 2007 - August 2007</p>
+    <p style='font-size:8pt'>~4-6 hrs/week</p>
+      <p class=p2>Organized stored foods, performed daily chores,
+      helped with delivery of meals to the elderly</p><br>
+    <p><b>Dribbler’s Club</b>, Oakland, MD — Instructor</p>
+    <p>June 2005 - August 2005</p>
+    <p style='font-size:8pt'>~2-4 hrs/week</p>
+      <p class=p2>Taught younger children basketball techniques</p><br>
+    <p class=p2>My work history began long before the projects shown above. I worked while pursuing engineering and astronomy coursework. Later, I stepped away from M-NCPPC to care for a terminally ill family member. I have since returned to professional caregiving through Home Helpers of Westminster. The projects above show my technical direction. This record shows the work ethic behind it.</p>
+</div>
+</div>
+</div>
 </body>
 </html>
